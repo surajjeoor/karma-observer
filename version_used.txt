@@ -1,0 +1,26 @@
+OS                     Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+Environment            Linux
+Python                 3.12.3
+Install                pip
+Path                   /home/sjeoor/karma_is_observed/rt_yolo_venv/lib/python3.12/site-packages/ultralytics
+RAM                    15.27 GB
+Disk                   142.6/1006.9 GB
+CPU                    AMD Ryzen 7 8845HS w/ Radeon 780M Graphics
+CPU count              16
+GPU                    NVIDIA GeForce RTX 4070 Laptop GPU, 8188MiB
+GPU count              1
+CUDA                   12.4
+
+numpy                  ✅ 2.4.4>=1.23.0
+matplotlib             ✅ 3.11.0>=3.3.0
+opencv-python             4.14<=5.0.0
+pillow                 ✅ 12.2.0>=7.1.2
+pyyaml                 ✅ 6.0.3>=5.3.1
+requests               ✅ 2.34.2>=2.23.0
+torch                  ✅ 2.6.0+cu124>=1.8.0
+torch                  ✅ 2.6.0+cu124!=2.4.0,>=1.8.0; sys_platform == "win32"
+torchvision            ✅ 0.21.0+cu124>=0.9.0
+psutil                 ✅ 7.2.2>=5.8.0
+polars                 ✅ 1.42.1>=0.20.0
+nvidia-ml-py           ✅ 13.610.43>=12.0.0
+ultralytics-thop       ✅ 2.0.20>=2.0.18
