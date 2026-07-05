@@ -1,0 +1,24 @@
+# Virtual environments
+rt_yolo_venv/
+.venv/
+venv/
+
+# Model weights (auto-download; too big for git)
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Datasets (LIRIS D2 stays local — ~14 GB)
+datasets/
+*.tar
+*.tgz
+data/
+
+# Ultralytics run outputs
+runs/
+
+# Python cruft
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
